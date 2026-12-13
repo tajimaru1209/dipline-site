@@ -1,14 +1,16 @@
-:root{--velvet:#3c0910;--deep:#1f0306;--brass:#dcb36b;--cream:#faf0dc;--muted:#e9d9c2}
+:root{--bg:#0a0c0f;--panel:#14171c;--line:#2c313a;--text:#f3f2ee;--dim:#a9adb6;--hair:#d4ff3a;--track:#e2542f}
 *{box-sizing:border-box}
-body{margin:0;background:linear-gradient(90deg,#2a0408,#5a0d17 25%,#2a0408 50%,#5a0d17 75%,#2a0408);background-size:180px 100%;color:var(--cream);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}
-main{max-width:760px;margin:0 auto;padding:40px 22px 70px;background:rgba(20,3,6,.88);min-height:100vh;border-left:1px solid rgba(220,179,107,.25);border-right:1px solid rgba(220,179,107,.25)}
-header{display:flex;align-items:center;gap:18px;margin-bottom:10px}
-header img{width:86px;height:86px;border-radius:20px;box-shadow:0 6px 24px rgba(0,0,0,.6)}
-h1{font-family:"New York",Georgia,serif;font-style:italic;font-size:40px;margin:0;color:var(--brass)}
-h2{font-family:"New York",Georgia,serif;color:var(--brass);font-size:26px;margin-top:42px;border-bottom:1px solid rgba(220,179,107,.3);padding-bottom:6px}
-h3{font-size:18px;margin:24px 0 4px;color:var(--cream)}
-p,li{color:var(--muted)}
-a{color:var(--brass)}
-.lead{font-size:19px;color:var(--cream)}
-.note{font-size:14px;opacity:.8}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Helvetica Neue","Hiragino Sans",sans-serif}
+main{position:relative;max-width:760px;margin:0 auto;padding:44px 22px 70px;min-height:100vh}
+main::before{content:"";position:fixed;top:0;bottom:0;left:50%;width:1px;background:linear-gradient(var(--hair),transparent 60%);opacity:.18;pointer-events:none}
+header{display:flex;align-items:center;gap:18px;margin-bottom:12px}
+header img{width:86px;height:86px;border-radius:20px;box-shadow:0 8px 28px rgba(0,0,0,.6)}
+h1{font-size:40px;font-weight:900;font-stretch:condensed;letter-spacing:.02em;margin:0;color:var(--text)}
+h2{font-size:14px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--hair);margin-top:46px;border-bottom:1px solid var(--line);padding-bottom:8px}
+h3{font-size:18px;margin:24px 0 4px;color:var(--text)}
+p,li{color:var(--dim)}
+b{color:var(--text)}
+a{color:var(--hair)}
+.lead{font-size:19px;color:var(--text)}
+hr{border:0;border-top:1px solid var(--line);margin:56px 0 36px}
 small{opacity:.7}
